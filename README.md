@@ -1,5 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=750&duration=3500&pause=1500&color=0CF72A&center=true&vCenter=true&multiline=true&width=800&height=75&lines=My+name+is+Anirudh+Kotla;An+AI+student+researcher+trying+to+understand+how+AI+thinks.)](https://git.io/typing-svg)
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=750&duration=3500&pause=1500&color=0CF72A&center=true&vCenter=true&multiline=true&repeat=false&width=800&height=75&lines=My+name+is+Anirudh+Kotla;An+AI+student+researcher+trying+to+understand+how+AI+thinks.)](https://git.io/typing-svg)
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
