@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Anirudh Kotla</h1>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0CF72A&width=435&lines=My+name+is+Anirudh+Kotla)](https://git.io/typing-svg)
 <h3 align="center">An AI student researcher trying to understand how AI thinks.</h3>
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
